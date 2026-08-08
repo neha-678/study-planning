@@ -1,0 +1,28 @@
+﻿# Environment & secrets
+.env
+*.env
+
+# PDF and documents
+*.pdf
+*.docx
+*.pptx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qdrant local storage
+storage/

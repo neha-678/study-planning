@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand palette — deep indigo base, amber accent, soft neutrals */
+  --bg-base:      #0f0e17;
+  --bg-surface:   #1a1929;
+  --bg-card:      #221f35;
+  --bg-hover:     #2d2a47;
+  --border:       #3d3860;
+  --border-light: #524e7a;
+
+  --text-primary:   #ede9ff;
+  --text-secondary: #a49fc8;
+  --text-muted:     #6b6590;
+
+  --accent-primary:  #7c6af7;   /* indigo-violet */
+  --accent-glow:     #5b4fe8;
+  --accent-amber:    #f5a623;   /* warm amber for highlights */
+  --accent-teal:     #2dd4bf;   /* teal for success states */
+  --accent-rose:     #f472b6;   /* rose for priority badges */
+
+  --priority-high:   #f87171;
+  --priority-medium: #fbbf24;
+  --priority-low:    #34d399;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-light); }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
